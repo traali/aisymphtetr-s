@@ -1,0 +1,32 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.game-container {
+    text-align: center;
+}
+
+canvas {
+    border: 1px solid #000;
+    background-color: #fff;
+}
+
+#start-button {
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.scoreboard {
+    margin: 10px 0;
+}
+
+button:focus {
+    outline: none;
+}
